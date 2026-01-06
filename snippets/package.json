@@ -1,0 +1,8 @@
+{
+  "name": "Pulsar-snippets",
+  "contributes": {
+    "snippets": [
+      { "language": "cpp", "path": "./bit.json" }
+    ]
+  }
+}
