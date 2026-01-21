@@ -71,7 +71,7 @@ return {
                     },
                     init_options = {
                         fallbackFlags = {
-                            "-std=c++14",
+                            "-std=c++23",
                             "-Wall",
                             "-Wextra",
                             "-Wshadow",
@@ -88,5 +88,14 @@ return {
         dependencies = { "OXY2DEV/markview.nvim" },
         opts = {},
         cmd = "Store",
+    },
+    {
+        "keaising/im-select.nvim",
+        config = function()
+            require("im_select").setup({})
+        end,
+    },
+    {
+        "ThePrimeagen/vim-be-good",
     },
 }
